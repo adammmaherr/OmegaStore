@@ -10,13 +10,14 @@
 
     <header>
         <h2>OmegaStore</h2>
-
         <div class="nav-links">
+            <input type="checkbox" id="theme-toggle">
+<label for="theme-toggle" class="theme-button"></label>
             <a href="index.html">Home</a>
-            <a href="test.html">Products</a>
-            <a href="index.html">About Us</a>
+            <a href="test.html" class="active">Products</a>
             <a href="contactus.html">Contact Us</a>
         </div>
+        
     </header>
 
     <hr class="header-line">
@@ -25,7 +26,19 @@
         <h1>Our <span>Products</span></h1>
         <p class="intro">Explore our latest products</p>
 
-        <section class="product-section">
+        <input type="radio" name="category" id="all" checked>
+        <label for="all">All</label>
+
+        <input type="radio" name="category" id="smartphones">
+        <label for="smartphones">Smartphones</label>
+
+        <input type="radio" name="category" id="laptops">
+        <label for="laptops">Laptops</label>
+
+        <input type="radio" name="category" id="accessories">
+        <label for="accessories">Accessories</label>
+
+        <section class="product-section" id="smartphones-section">
             <h1>Smartphones</h1>
 
             <div class="products-container">
@@ -34,24 +47,69 @@
                     <h2>iPhone 16</h2>
                     <p>Powerful performance, advanced camera system, and elegant design.</p>
                     <h3>$799</h3>
+                    <a href="#iphone16-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
                 <div class="product-card">
                     <h2>Samsung Galaxy S25</h2>
                     <p>Smart performance, stunning display, and advanced AI features.</p>
                     <h3>$899</h3>
+                    <a href="#S25-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
                 <div class="product-card">
                     <h2>OnePlus 13</h2>
                     <p>Fast performance, brilliant display, and long-lasting battery life.</p>
                     <h3>$759</h3>
+                    <a href="#plus13-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
+                </div>
+
+                <div class="product-card">
+                    <h2>Iphone 13</h2>
+                    <p>A powerful smartphone featuring the A15 Bionic chip, dual-camera system, stunning Super Retina XDR display, and long-lasting battery life.</p>
+                    <h3>$759</h3>
+                    <a href="#iphone13-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
+                </div>
+
+                <div class="product-card">
+                    <h2>Iphone 14</h2>
+                    <p>Enjoy smooth performance with the A15 Bionic chip, advanced dual cameras, bright OLED display, and useful safety features.</p>
+                    <h3>$759</h3>
+                    <a href="#iphone14-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
+                </div>
+
+                <div class="product-card">
+                    <h2>Samsung Ultra S26</h2>
+                    <p>Discover powerful performance with an advanced processor, vibrant Dynamic AMOLED 2X display, versatile camera system, and intelligent Galaxy AI features.</p>
+                    <h3>$759</h3>
+                    <a href="#S26-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
+                </div>
+
+                <div class="product-card">
+                    <h2>Iphone 15</h2>
+                    <p>Experience the A16 Bionic chip, 48MP main camera, Dynamic Island, Super Retina XDR display, and convenient USB-C connectivity.</p>
+                    <h3>$759</h3>
+                    <a href="#iphone15-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
             </div>
         </section>
 
-        <section class="product-section">
+        <section class="product-section" id="laptops-section">
             <h1>Laptops</h1>
 
             <div class="products-container">
@@ -60,18 +118,24 @@
                     <h2>Gaming Laptop</h2>
                     <p>High performance, powerful graphics, and smooth gaming experience.</p>
                     <h3>$1299</h3>
+                    <a href="#laptop-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
                 <div class="product-card">
                     <h2>MacBook Air</h2>
                     <p>Lightweight design, powerful performance, and long battery life.</p>
                     <h3>$1099</h3>
+                    <a href="#macbook-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
             </div>
         </section>
 
-        <section class="product-section">
+        <section class="product-section" id="accessories-section">
             <h1>Accessories</h1>
 
             <div class="products-container">
@@ -80,33 +144,166 @@
                     <h2>Wireless Headphones</h2>
                     <p>Enjoy clear sound and a comfortable wireless experience.</p>
                     <h3>$149</h3>
+                    <a href="#headphones-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
                 <div class="product-card">
                     <h2>Smart Watch</h2>
                     <p>Stay connected with useful smart features and notifications.</p>
                     <h3>$199</h3>
+                    <a href="#Smartwatch-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
                 <div class="product-card">
                     <h2>Gaming Mouse</h2>
                     <p>Precise control and comfortable design for gaming.</p>
                     <h3>$59</h3>
+                    <a href="#mouse-specs">View Specs</a>
+                    <br>
+                    <button>Buy now</button>
                 </div>
 
             </div>
         </section>
 
+        <!-- Smartphone Popups -->
+
+        <div class="popup" id="iphone16-specs">
+            <div class="popup-content">
+                <h2>iPhone 16 Specs</h2>
+                <p>Storage: 128GB / 256GB / 512GB</p>
+                <p>Display: 6.1-inch OLED</p>
+                <p>Battery: Up to 22 hours video playback</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="S25-specs">
+            <div class="popup-content">
+                <h2>Samsung Galaxy S25 Specs</h2>
+                <p>Storage: 128GB / 256GB</p>
+                <p>Display: 6.2-inch Dynamic AMOLED 2X</p>
+                <p>Battery: 4000mAh</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="plus13-specs">
+            <div class="popup-content">
+                <h2>OnePlus 13 Specs</h2>
+                <p>Storage: 256GB / 512GB</p>
+                <p>Display: 6.82-inch AMOLED</p>
+                <p>Battery: 6000mAh</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="iphone13-specs">
+            <div class="popup-content">
+                <h2>iPhone 13 Specs</h2>
+                <p>Storage: 128GB / 256GB / 512GB</p>
+                <p>Display: 6.1-inch Super Retina XDR OLED</p>
+                <p>Battery: Up to 19 hours video playback</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="iphone14-specs">
+            <div class="popup-content">
+                <h2>iPhone 14 Specs</h2>
+                <p>Storage: 128GB / 256GB / 512GB</p>
+                <p>Display: 6.1-inch Super Retina XDR OLED</p>
+                <p>Battery: Up to 20 hours video playback</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="S26-specs">
+            <div class="popup-content">
+                <h2>Samsung Galaxy S26 Ultra Specs</h2>
+                <p>Storage: 256GB / 512GB / 1TB</p>
+                <p>Display: 6.9-inch Dynamic AMOLED 2X</p>
+                <p>Battery: 5000mAh</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="iphone15-specs">
+            <div class="popup-content">
+                <h2>iPhone 15 Specs</h2>
+                <p>Storage: 128GB / 256GB / 512GB</p>
+                <p>Display: 6.1-inch Super Retina XDR OLED</p>
+                <p>Battery: Up to 20 hours video playback</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <!-- Laptop Popups -->
+
+        <div class="popup" id="laptop-specs">
+            <div class="popup-content">
+                <h2>Gaming Laptop Specs</h2>
+                <p>Storage: 1TB SSD</p>
+                <p>Display: 15.6-inch Full HD</p>
+                <p>Battery: 70Wh</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="macbook-specs">
+            <div class="popup-content">
+                <h2>MacBook Air Specs</h2>
+                <p>Storage: 256GB SSD</p>
+                <p>Display: 13.6-inch Liquid Retina</p>
+                <p>Battery: Up to 18 hours video playback</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <!-- Accessories Popups -->
+
+        <div class="popup" id="headphones-specs">
+            <div class="popup-content">
+                <h2>Wireless Headphones Specs</h2>
+                <p>Storage: Not applicable</p>
+                <p>Display: Not available</p>
+                <p>Battery: Up to 30 hours</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="Smartwatch-specs">
+            <div class="popup-content">
+                <h2>Smart Watch Specs</h2>
+                <p>Storage: 32GB</p>
+                <p>Display: 1.9-inch AMOLED</p>
+                <p>Battery: Up to 2 days</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
+        <div class="popup" id="mouse-specs">
+            <div class="popup-content">
+                <h2>Gaming Mouse Specs</h2>
+                <p>Storage: Not applicable</p>
+                <p>Display: Not available</p>
+                <p>Battery: Up to 70 hours</p>
+                <a href="#">Close</a>
+            </div>
+        </div>
+
     </main>
 
     <footer>
         <h3>More of OmegaStore</h3>
-
         <div class="footer-links">
             <a href="index.html">Home</a>
             <a href="contactus.html">Contact Us</a>
         </div>
-
         <p>© 2026 OmegaStore. All rights reserved.</p>
     </footer>
 
