@@ -1,0 +1,256 @@
+body{
+    background-color: #111;
+    color: white;
+    background-image: url("back.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+header{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    align-items: center;
+    border-radius: 5px;
+}
+
+header h2{
+    color: gold;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    color: aliceblue;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.nav-links a:hover{
+    color: gold;
+}
+
+.header-line{
+    margin-top: 0;
+    border-color: #111;
+}
+
+
+main{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+}
+
+main h1 span,
+.values h1 span{
+    color: gold;
+}
+
+.intro{
+    font-size: 18px;
+    color: #bbb;
+}
+
+.description{
+    font-size: 15px;
+}
+
+main button{
+    background-color: gold;
+    color: #111;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-family: Georgia, serif;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+main button:hover{
+    background-color: rgb(255, 235, 119);
+    transform: scale(1.05);
+    box-shadow: 0 0 10px gold;
+}
+
+
+.who-we-are{
+    text-align: center;
+}
+
+
+.values{
+    text-align: center;
+    padding-top: 15px;
+}
+
+.values-container{
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    width: 80%;
+    margin: auto;
+}
+
+.value-card{
+    background-color: #202020;
+    padding: 20px;
+    border: gold 1px solid;
+    border-radius: 10px;
+    flex: 1;
+    margin: 15px;
+    transition: 0.4s;
+
+}
+
+.value-card h2{
+    color: gold;
+}
+.value-card:hover{
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+    transform: scale(1.05);
+}
+
+footer{
+    background-color: rgb(15, 15, 15);
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #665500;
+    margin-top: 30px;
+}
+
+footer h3{
+    font-weight: 100;
+}
+
+.footer-links{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.footer-links a{
+    color: gold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover{
+    color: white;
+}
+
+footer p{
+    color: grey;
+}
+.product-card h3{
+    color: gold;
+}
+
+.products-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.product-card{
+    background-color: #202020;
+    border: 1px solid gold;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    transition: 0.3s;
+        margin: 20px;
+
+}
+
+.product-card h2{
+    color: white;
+    font-size: 23px;
+
+}
+
+.product-card h3{
+    color: gold;
+    font-size: 22px;
+margin-top: 20px;
+text-shadow: 0 0 7px rgba(255, 215, 0, 0.4);
+}
+.product-card:hover{
+        transform: scale(1.05);
+
+    box-shadow: 0px 0px 10px #665500;
+}
+form{
+    width: 40%;
+    margin: auto;
+    text-align: center;
+    background-color: #202020;
+    padding: 25px;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+form input{
+    background-color: #111;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 10px;
+    width: 80%;
+    margin-top: 6px;
+
+}
+form textarea{
+    background-color: #111;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 10px;
+    width: 80%;
+    margin-top: 6px;
+}
+form button{
+    background-color: gold;
+    color: #111;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    width: 90%;
+    transition: 0.3s;
+    margin-top: 10px;z
+}
+
+form button:hover{
+    background-color: rgb(255, 235, 119);
+    transform: scale(1.05);
+    box-shadow: 0 0 10px gold;
+}
+form{
+    transition: 0.3s;
+}
+
+form:hover{
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+form h2{
+    color: gold;
+}
+
+.form-description{
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+form label{
+    display: inline-block;
+    margin-bottom: 8px;
+}
